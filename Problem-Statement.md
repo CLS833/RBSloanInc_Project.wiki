@@ -20,9 +20,9 @@ Entirety of R B Sloan, Inc. employees.
 
 
 # Assumptions
-___An assumption is "a thing that is accepted as true or as certain to happen, without proof."___
-___Recognizing assumptions is a key skill of critical thinking. ___
-
-___Make a bulleted list of some assumptions that you and / or the clients are making related to the business and the problem. ___
+* The software will allow for users to enter their personal credentials to login.
+* The software will allow for users to upload photos of receipts, as well as explanations regarding receipts within textboxes, in order to submit receipts appropriately.
+* The users will be able to utilize the software via their smart devices.
+* The users have basic computer, mobile app, web app, and/or website knowledge.
 
 ___Submit a link to your problem statement.___
