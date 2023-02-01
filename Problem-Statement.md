@@ -24,5 +24,3 @@ Entirety of R B Sloan, Inc. employees.
 * The software will allow for users to upload photos of receipts, as well as explanations regarding receipts within textboxes, in order to submit receipts appropriately.
 * The users will be able to utilize the software via their smart devices.
 * The users have basic computer, mobile app, web app, and/or website knowledge.
-
-___Submit a link to your problem statement.___
