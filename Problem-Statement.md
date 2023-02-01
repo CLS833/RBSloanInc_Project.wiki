@@ -1,7 +1,24 @@
 # Problem Statement
-___Write a problem statement. A problem statement could be as short as a single sentence or as detailed as multiple pages with separate sections for Goals, Boundaries / Scope, Success criteria, Constraints, Assumptions, Stakeholders, and Timelines. We will define most of those things later so your problem statement can be brief for now, about a paragraph or two. The target audience for this document would be project stakeholders like the CEO, people who would use the software that is eventually developed, and the development team. You would share this statement with everyone to make sure that your understanding of the problem is correct and that everyone is in agreement. ___
+The company, R B Sloan, Inc.'s employees and stakeholders make many purchases on the company's behalf. In doing so, receipts need be submitted weekly, in order to balance the company's account, as well as utilize for taxes. The company needs a structured way to organize said receipts.
+## Goals
+Create a system in which the company can organize their receipts appropriately.
+## Boundaries/Scope
+Inclusive to software which will enable the company to have a system in which all employees that make purchases on behalf of the company will be able to submit their receipts via a smart device and personalized login, in order for all company purchases to be tracked appropriately.
+## Success Criteria
+The project is set to be available within 6 months from the start date of coding. The company hopes to have ability to utilize this product by the Fall (2023). The company intends to create better organization and consistent productivity in so using this product.
+## Constraints
+The project is set to complete within 6 months from the start date of coding, or by the Fall (2023). The software must be compatible with current iOS, Android, Microsoft Windows, masOS, Linux systems.
+## Assumptions
+* The software will allow for users to enter their personal credentials to login.
+* The software will allow for users to upload photos of receipts, as well as explanations regarding receipts within textboxes, in order to submit receipts appropriately.
+* The users will be able to utilize the software via their smart devices.
+* The users have basic computer, mobile app, web app, and/or website knowledge.
+## Stakeholders
+Entirety of R B Sloan, Inc. employees.
+## Timelines
+6 months from start date of coding or by the Fall (2023).
 
-___The problem statement should not include a solution.___
+
 # Assumptions
 ___An assumption is "a thing that is accepted as true or as certain to happen, without proof."___
 ___Recognizing assumptions is a key skill of critical thinking. ___
