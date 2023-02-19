@@ -1,27 +1,52 @@
 # General Requirement Statement Notes
-*** Add notes related to requirement statements in general.
+Requirement Statements state the problem within the business in which they are seeking to change. These come from stakeholders of which are concerned with the outcome of the software that is to be changed. Software requirements must be verifiable within available resource constraints. They are typically uniquely identified in so they can be configured over their entire life cycle.
+
 ## Product and Process Requirements
-*** Differentiate between a product requirement and a process requirement. (SWEBOK 1.2)
+A product requirement state’s the limitations to which the software that is to be developed needs be fulfilled, it states it’s necessities. However a process requirement lists limitations regarding the development of the software itself. The product requirement is a makeup of what is requested as being needed per the stakeholders. The process requirements are usually decided by the development team, the customer or even an outside party such as a safety regulator.
+
 ## Functional and Nonfunctional Requirements
-*** Differentiate between a functional requirement and a nonfunctional requirement. (SWEBOK 1.3)
+Functional requirements state how the software is to work, and includes the capabilities or the features it is to obtain. Nonfunctional requirements give explanation to how the software should perform, including it’s constraints or it’s quality requirements.
+
 ## Requirements Construct
-*** Summarize and cite 29148-2018 5.2.4
+A specified requirement entails the constraints boundaries, it’s conditions are qualified as being measurable, its problem(s) being solvable, it’s concerns made available by the stakeholder(s) are addressed, as well as ensuring it’s verifiable. A requirement expresses a need, as well as outlining it’s limitations. Specific keywords and terms must be agreed upon in advance before proceeding with presentation of the requirements. Each requirement must be measurable as a qualitative or quantitative attribute.
+
+(Institute of Electrical and Electronics Engineers, I. (2018). ISO/IEC/IEEE International Standard - Systems and software engineering -- Life cycle processes -- Requirements engineering. New York, NY, USA.)
+
 ## Characteristics of individual requirements
-*** Summarize and cite 29148-2018 5.2.5
+Each requirement must posses necessity, hold an appropriate level to which it refers to its entity, include detailed and well documented information pertaining to each of the listed requirements, it must be unambiguous, complete, singular, feasible, verifiable, correct, and conforming to a standard template of writing, when applicable.
+
+(Institute of Electrical and Electronics Engineers, I. (2018). ISO/IEC/IEEE International Standard - Systems and software engineering -- Life cycle processes -- Requirements engineering. New York, NY, USA.)
+
 ## Requirements language criteria
-*** Summarize and cite 29148-2018 5.2.7
+Requirements should be listed in ways in which the “what” of the need is stated, differentiating from the “how” of the need. Terms in which should not be use include those of superlatives, subjective language, vague pronouns, ambiguous terms, open-ended or non-verifiable terms, comparative phrases, those which hold loopholes, terms which imply totality, and incomplete references.
+
+(Institute of Electrical and Electronics Engineers, I. (2018). ISO/IEC/IEEE International Standard - Systems and software engineering -- Life cycle processes -- Requirements engineering. New York, NY, USA.)
+
 ## Requirements attributes
-*** Summarize and cite 29148-2018 5.2.8
+Descriptive attributes should be included within requirements in order to assist in order to better identify, and in which to better understand management of the requirements. Examples of such should include uniquely being identifiable, implementation of a version number, shall have an owner in regards to the one who has say over said requirement, shall hold stakeholder priority, have a risk value assigned to it, be rationale, have noted difficulty, and shall be classified by type.
+
+Requirements type attributes hold examples which include functional requirements that shall be performed as a result, hold interface in which defining how the system will interact with it’s external parts, process requirements, quality requirements, usability/quality-in-use requirements, and human factors requirements.
+
+(Institute of Electrical and Electronics Engineers, I. (2018). ISO/IEC/IEEE International Standard - Systems and software engineering -- Life cycle processes -- Requirements engineering. New York, NY, USA.)
+
 # Sample Requirement Statement
-*** Write one good original requirement for any software project.
+The search facility shall allow the user to find a receipt based on Date, Amount, Job, Company, Item Description.
+
 ## Characteristics of this individual requirement
-*** List each characteristic of individual requirements from 5.2.5 and justify how your requirement possesses that characteristic.
-*** For example:
-*** Conforming: This requirement uses a syntax templates from 29148-2018 5.2.4 Figure 1 — Examples of functional requirements syntax.  
+* Necessary: The requirement defines an essential capability to the software of which needs to be solved and included.
+* Appropriate: The requirement includes the appropriate amount of listed searchable items as required for the software.
+* Unambiguous: It is clear as to what the interpretation of the requirement is stated in meaning.
+* Complete: No other information is needed in which to understand the details of the requirement.
+* Singular: The requirement states the sole purpose of what is to be searchable.
+* Feasible: The requirement is that of which can be factored in for it’s systems constraints.
+* Verifiable: The requirement is measurable as it is a testable feature.
+* Correct: The requirement states what is required as per the stakeholders needs.
+* Conforming: Not applicable.
+
 ## Requirements language criteria
-*** Justify how your requirement meets all of the criteria from 5.2.7.
+My requirement does not include superlatives, nor subjective language. It does not include vague pronouns, ambiguous terms, open-ended  or non-verifiable terms. There are no comparative phrases or loopholes, nor terms that imply totality. There are no references of which are incomplete.
+
 ## Requirements attributes
-*** Include at least the following attributes from 2.5.8: 
-*** Identification: It must be uniquely identified so that it can be subjected to software configuration management over the entire life cycle of the feature and of the software. (If the requirement is related to making a payment on an order for example, the unique identifier could be words, like Order.Pay, or numbers, like 1., or a combination, like Order-1.)
-*** Stakeholder Priority: It must have a priority rating to enable tradeoffs in the face of finite resources and a status value to enable project progress to be monitored. (You could just write "Priority: Highest" or High, Medium, Low, Lowest, or use 1-5 with 1 being highest) See [factors that influence the prioritization of requirementsLinks to an external site.](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/3332/Techniques-to-Prioritize-Requirements.aspx). 
-*** Type: Identify and justify whether your requirement is a product requirement or process requirement. Identify and justify if your requirement is a functional requirement or nonfunctional requirement.
+* Identification: Receipt.Search
+* Priority: High
+* My requirement is a product requirement, in which it states the necessities of which the software is to support. It is a functional requirement as it is a mandatory, product feature, of which is focused on the user requirements, and describes what the product does.
