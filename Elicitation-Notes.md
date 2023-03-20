@@ -14,6 +14,11 @@ identify and describe in your own words all of the bulleted techniques for requi
 * Functional flow block diagrams (Oliver, Kelliher, and Keegan 1997) : This additionally helps to provide for a visual representation of the way the systems functions interact with each other as a whole.
 ## Examples of Stakeholders
 List and and describe typical examples of software stakeholders. (SWEBOK 2.2)
+Users - those who utilize the software's system.
+Customers - this includes the software's target market.
+Market Analysis - those in marketing seek what is needed for success of the product.
+Regulators - regulations for the software must comply with standards.
+Software Engineers - those that develop the systems software.
 ## Identifying stakeholders
 Describe how you can go about identifying stakeholders involved with software engineering projects.
 ## Sources
