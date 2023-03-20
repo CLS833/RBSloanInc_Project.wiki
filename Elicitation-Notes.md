@@ -1,5 +1,4 @@
 ## General Techniques
-identify and describe in your own words all of the bulleted techniques for requirements elicitation in general. (Interviews, scenarios, etc.)
 * Structured brainstorming workshops : These would help with retrieving the entire groups thoughts in a quick and blurted way in so to see what people are thinking without second guessing themselves.
 * Interviews and questionnaires : This is good because you can receive the direct communication from the stakeholder.
 * Technical, operational, and/or strategy documentation review : This is beneficial as it allows for the team to obtain a full understanding of the system as a whole.
@@ -13,13 +12,12 @@ identify and describe in your own words all of the bulleted techniques for requi
 * Activity diagrams (OMG 2010) : Allows to visualize a flow of the processes and the activities entailed within the system.
 * Functional flow block diagrams (Oliver, Kelliher, and Keegan 1997) : This additionally helps to provide for a visual representation of the way the systems functions interact with each other as a whole.
 ## Examples of Stakeholders
-List and and describe typical examples of software stakeholders. (SWEBOK 2.2)
-Users - those who utilize the software's system.
-Customers - this includes the software's target market.
-Market Analysis - those in marketing seek what is needed for success of the product.
-Regulators - regulations for the software must comply with standards.
-Software Engineers - those that develop the systems software.
+* Users - those who utilize the software's system.
+* Customers - this includes the software's target market.
+* Market Analysis - those in marketing seek what is needed for success of the product.
+* Regulators - regulations for the software must comply with standards.
+* Software Engineers - those that develop the systems software.
 ## Identifying stakeholders
-Describe how you can go about identifying stakeholders involved with software engineering projects.
+If you know the products goals & objectives, you can seek then by interviewing, and reviewing the projects documentation to confirm who the projects stakeholders are.
 ## Sources
 Identify and describe in your own words all of the bulleted sources from which requirements can be elicited in general. (SWEBOK 3.1)
