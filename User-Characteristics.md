@@ -2,10 +2,10 @@ Think of all the people who are affected by your project, who have influence or 
 ## Stakeholders
 * President of company, R B Sloan, Inc. The oversee the entire operation and will be the final viewer in all the receipts and payments that have been, and are to be processed based on the accuracy of the system.
 ## User Characteristics
-Describe general characteristics of the intended groups of users of your software including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise.
-* the users will...
-** range from adults, age 18 - 65 (currently).
-
+The users will...
+* range from adults, age 18 - 65 (currently).
+* have a beginner to advanced level of using general mobile and web based applications.
+* range from a did not finish high-school level to technical college, 4-year college level of education.
 ##  Elicitation Plan
 describe which techniques you will employ for your project in detail. At a minimum, your plan should include:
 Interviews of multiple stakeholders.
