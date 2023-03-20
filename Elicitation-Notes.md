@@ -21,3 +21,9 @@
 If you know the products goals & objectives, you can seek then by interviewing, and reviewing the projects documentation to confirm who the projects stakeholders are.
 ## Sources
 Identify and describe in your own words all of the bulleted sources from which requirements can be elicited in general. (SWEBOK 3.1)
+* Goals
+* Domain Knowledge
+* Stakeholders
+* Business Rules
+* The operational environment
+* The organizational environment
