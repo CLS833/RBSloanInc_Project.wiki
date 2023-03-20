@@ -21,9 +21,9 @@
 If you know the products goals & objectives, you can seek then by interviewing, and reviewing the projects documentation to confirm who the projects stakeholders are.
 ## Sources
 Identify and describe in your own words all of the bulleted sources from which requirements can be elicited in general. (SWEBOK 3.1)
-* Goals
-* Domain Knowledge
-* Stakeholders
-* Business Rules
-* The operational environment
-* The organizational environment
+* Goals - the overall purpose (or problem) that needs to be solved for success of the product.
+* Domain Knowledge - without knowledge and understanding of the field, it will be difficult to fully grasp all the components in making successful product.
+* Stakeholders - helpful to provide valuable insight into the requirements of the system that is to be developed.
+* Business Rules - these help to define the _yays_ and _nays_, in order to know how to proceed properly based on the companies specific rules.
+* The operational environment - helps to define the systems conditions in which it will successfully and properly operate.
+* The organizational environment - gives insight to the structure, culture, policies and practices of the organization to where the software development is being done.
